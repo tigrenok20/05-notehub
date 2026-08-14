@@ -13,7 +13,7 @@ interface FetchNotesResponse {
 }
 
 export const fetchNotes = async (
-  search: string | null,
+  search: string,
   page: number,
   perPage: number = 12,
 ): Promise<FetchNotesResponse> => {
