@@ -1,7 +1,7 @@
 import { useMutation, useQueryClient } from "@tanstack/react-query";
 import * as Yup from "yup";
 import { createNote } from "../../services/noteService";
-import { NoteTagValues, type Note, type NoteTag } from "../../types/note";
+import { NoteTagValues, type NoteTag } from "../../types/note";
 import { Formik, Form, Field, ErrorMessage } from "formik";
 import css from "./NoteForm.module.css";
 import toast from "react-hot-toast";
