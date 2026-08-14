@@ -1,10 +1,10 @@
-import type { MouseEvent, ReactElement } from "react";
+import type { MouseEvent } from "react";
 import { useEffect } from "react";
 import { createPortal } from "react-dom";
 import css from "./Modal.module.css";
 
 interface ModalProps {
-  children: ReactElement;
+  children: React.ReactNode;
   onClose: () => void;
 }
 

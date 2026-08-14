@@ -18,8 +18,9 @@ const DEBOUNCE_DELAY_MS = 300;
 export default function App() {
   const [currentPage, setCurrentPage] = useState(FIRST_PAGE);
   const [isAddind, setIsAdding] = useState(false);
-  const [search, setSearch] = useState<string | null>(null);
+  const [search, setSearch] = useState<string>("");
   const debounced = useDebouncedCallback((value) => {
+    setCurrentPage(FIRST_PAGE);
     setSearch(value);
   }, DEBOUNCE_DELAY_MS);
 

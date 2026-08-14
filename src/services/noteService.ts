@@ -24,7 +24,9 @@ export const fetchNotes = async (
   return data;
 };
 
-export const createNote = async (note: Note): Promise<Note> => {
+export const createNote = async (
+  note: Pick<Note, "title" | "content" | "tag">,
+): Promise<Note> => {
   const { data } = await axios.post<Note>("/notes", note, {
     headers: getHeaders(),
   });

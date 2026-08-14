@@ -40,7 +40,7 @@ export default function NoteForm({ onClose }: NoteFormProps) {
       onClose();
     },
     onError() {
-      toast.error("Couldn't delete the note");
+      toast.error("Couldn't create the note");
     },
   });
 
@@ -49,7 +49,7 @@ export default function NoteForm({ onClose }: NoteFormProps) {
       title: formData.title,
       content: formData.content,
       tag: formData.tag as NoteTag,
-    } as Note);
+    });
   };
 
   return (
