@@ -17,7 +17,7 @@ const DEBOUNCE_DELAY_MS = 300;
 
 export default function App() {
   const [currentPage, setCurrentPage] = useState(FIRST_PAGE);
-  const [isAddind, setIsAdding] = useState(false);
+  const [isAdding, setIsAdding] = useState(false);
   const [search, setSearch] = useState<string>("");
   const debounced = useDebouncedCallback((value) => {
     setCurrentPage(FIRST_PAGE);
@@ -59,7 +59,7 @@ export default function App() {
           {isLoading && <Loader />}
           {isError && <ErrorMessage />}
           {data && data.notes.length > 0 && <NoteList notes={data.notes} />}
-          {isAddind && (
+          {isAdding && (
             <Modal onClose={handleCloseModal}>
               <NoteForm onClose={handleCloseModal} />
             </Modal>
